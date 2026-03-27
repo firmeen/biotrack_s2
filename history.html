@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biotrack S2 • History</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="history">
+  <header class="topbar">
+    <h1>Biotrack S2</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="history.html">History</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h2>History</h2>
+      <div class="toolbar">
+        <input id="history-date" type="date" />
+        <button id="history-load">Load</button>
+      </div>
+      <div id="history-state" class="muted">Choose a date and load records.</div>
+      <div class="table-wrap">
+        <table id="history-table">
+          <thead><tr><th>Timestamp</th><th>BPM Avg</th><th>TempC</th><th>IR</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/history.js"></script>
+</body>
+</html>
