@@ -1,0 +1,41 @@
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --text: #1b2430;
+  --muted: #64748b;
+  --line: #dbe3ed;
+  --primary: #1d4ed8;
+  --success: #15803d;
+  --warning: #b45309;
+  --danger: #b91c1c;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--text); }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding: 16px 24px; background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; }
+.topbar nav a { color: var(--muted); text-decoration:none; margin-left: 12px; padding: 8px 10px; border-radius: 8px; }
+.topbar nav a.active, .topbar nav a:hover { color: var(--primary); background: #e8efff; }
+.container { max-width: 1100px; margin: 20px auto; padding: 0 16px; display: grid; gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04); }
+.grid { display:grid; gap:16px; }
+.kpis { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.kpis h3 { margin:0 0 8px; color: var(--muted); font-size: .9rem; }
+.kpis p { margin:0; font-size: 1.3rem; font-weight: 700; }
+.badge { display:inline-block; padding: 6px 10px; border-radius: 999px; font-size:.8rem; font-weight:600; }
+.badge.info { background:#dbeafe; color:#1d4ed8; }
+.badge.warning { background:#ffedd5; color: var(--warning); }
+.badge.danger { background:#fee2e2; color: var(--danger); }
+.badge.success { background:#dcfce7; color: var(--success); }
+.toolbar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom: 12px; }
+input, select, button { padding: 8px 10px; border-radius: 8px; border:1px solid var(--line); }
+button { background: var(--primary); color:white; cursor:pointer; border-color: transparent; }
+.table-wrap { overflow:auto; }
+table { width:100%; border-collapse: collapse; }
+th, td { padding: 10px; border-bottom: 1px solid var(--line); text-align: left; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre-wrap; }
+.muted { color: var(--muted); }
+.events { display:grid; gap:10px; }
+.event { border: 1px solid var(--line); border-left: 5px solid var(--warning); border-radius: 10px; padding: 10px; background: #fff; }
+.event.danger { border-left-color: var(--danger); }
+@media (max-width: 720px) {
+  .topbar { flex-direction: column; align-items: flex-start; gap: 8px; }
+}

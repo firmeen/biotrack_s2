@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biotrack S2 • Events</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="events">
+  <header class="topbar">
+    <h1>Biotrack S2</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="history.html">History</a>
+      <a class="active" href="events.html">Events</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h2>Events Monitoring</h2>
+      <div class="toolbar">
+        <input id="events-date" type="date" />
+        <select id="events-severity">
+          <option value="all">All</option>
+          <option value="warning">Warning</option>
+          <option value="danger">Danger</option>
+        </select>
+        <button id="events-load">Load</button>
+      </div>
+      <div id="events-list" class="events"></div>
+    </section>
+  </main>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/events.js"></script>
+</body>
+</html>
